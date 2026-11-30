@@ -3,17 +3,7 @@ import { Wheat, Thermometer, Droplets, CloudRain, ShieldCheck, Search } from 'lu
 import { Page, PageBanner, Toc } from '../components/Page';
 import { RiskBadge } from '../components/ui';
 import { REGIONS, MONTHS, climatology, regionById, fmt } from '../lib/data';
-import { DISEASES, scoreDisease } from '../lib/risk';
-
-// General, widely recommended practices. Always follow local agricultural-university advice for chemical control.
-const MANAGEMENT = {
-  'rice-blast': ['Grow blast-resistant varieties recommended for the area', 'Avoid excess nitrogen fertiliser, apply it in split doses', 'Treat seed before sowing and destroy infected stubble'],
-  'bacterial-blight': ['Grow resistant varieties', 'Use balanced nitrogen and keep field bunds clean', 'Avoid letting water flow from infected fields into healthy ones'],
-  'yellow-rust': ['Sow resistant varieties at the recommended time', 'Scout fields closely in January–February', 'Spray only when advised by local experts on seeing first stripes'],
-  'leaf-rust': ['Use resistant varieties', 'Remove volunteer wheat plants that carry the fungus between seasons', 'Spray when advised once pustules appear'],
-  'late-blight': ['Plant healthy, certified seed tubers', 'Avoid overhead irrigation and remove infected plants early', 'Protective spray before cool, wet spells, as advised locally'],
-  'powdery-mildew': ['Grow tolerant varieties', 'Space plants for good air flow', 'Use sulphur-based or other recommended fungicides at first sign'],
-};
+import { DISEASES, MANAGEMENT, scoreDisease } from '../lib/risk';
 
 function topConditions(d) {
   const all = [];
